@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (Never commit secrets!)
+.env
+.env.local
+.env.*.local
+server/.env
+client/.env
+
+# Build outputs
+client/dist/
+build/
+
+# Local dev MongoDB data & logs
+server/.local-db/
+*.log
+.DS_Store
+Thumbs.db
