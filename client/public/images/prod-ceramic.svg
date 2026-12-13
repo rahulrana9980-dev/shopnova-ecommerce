@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafaf9"/>
+      <stop offset="100%" stop-color="#e7e5e4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#78716c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#78716c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#bg)"/>
+  <circle cx="300" cy="260" r="210" fill="url(#glow)"/>
+  <g transform="translate(300,255)">
+    
+    <path d="M-70,-15 L70,-15 L52,115 L-52,115 Z" fill="#f5f5f4" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M70,10 C110,10 110,75 62,75" fill="none" stroke="#f5f5f4" stroke-width="14" stroke-linecap="round"/>
+    <polygon points="-65,-85 65,-85 32,-15 -32,-15" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>
+  
+  </g>
+  <text x="300" y="510" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Kyoto Pour-Over</text>
+  <text x="300" y="542" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="500" fill="#64748b">Hand-Glazed Stoneware</text>
+</svg>

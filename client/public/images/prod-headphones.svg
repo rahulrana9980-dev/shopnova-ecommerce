@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#bg)"/>
+  <circle cx="300" cy="260" r="210" fill="url(#glow)"/>
+  <g transform="translate(300,255)">
+    
+    <path d="M-110,20 A110,110 0 0,1 110,20" fill="none" stroke="#1e293b" stroke-width="20" stroke-linecap="round"/>
+    <rect x="-130" y="10" width="44" height="96" rx="22" fill="#1e293b"/>
+    <rect x="86" y="10" width="44" height="96" rx="22" fill="#1e293b"/>
+    <rect x="-118" y="28" width="16" height="60" rx="8" fill="#ffffff" opacity="0.25"/>
+    <rect x="102" y="28" width="16" height="60" rx="8" fill="#ffffff" opacity="0.25"/>
+  
+  </g>
+  <text x="300" y="510" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700" fill="#0f172a">AeroSound ANC</text>
+  <text x="300" y="542" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="500" fill="#64748b">Matte Black Edition</text>
+</svg>

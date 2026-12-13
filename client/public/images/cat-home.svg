@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#bg)"/>
+  <circle cx="300" cy="260" r="210" fill="url(#glow)"/>
+  <g transform="translate(300,255)">
+    
+    <rect x="-75" y="100" width="150" height="22" rx="11" fill="#b45309"/>
+    <path d="M-15,100 L-55,-20 L55,-95" fill="none" stroke="#1e293b" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20,-115 L110,-65 L75,-20 L10,-65 Z" fill="#1e293b"/>
+    <polygon points="35,-45 95,-25 135,95 -10,95" fill="#fde047" opacity="0.25"/>
+  
+  </g>
+  <text x="300" y="510" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Home & Living</text>
+  <text x="300" y="542" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="500" fill="#64748b">Lighting & Artisanal Ceramics</text>
+</svg>
