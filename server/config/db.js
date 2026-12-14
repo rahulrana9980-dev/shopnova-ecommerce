@@ -10,6 +10,10 @@ const __dirname = path.dirname(__filename);
 let memoryServer = null;
 
 export async function connectDB(uriOverride = null) {
+  if (mongoose.connection.readyState === 1) {
+    return mongoose.connection;
+  }
+
   const targetUri = uriOverride || env.mongoUri;
 
   try {
